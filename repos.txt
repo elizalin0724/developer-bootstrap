@@ -1,0 +1,4 @@
+git@github.com:BESEYE-CLOUD-SECURITY/charging-platform-liff.git
+git@github.com:BESEYE-CLOUD-SECURITY/charging-platform.git
+git@github.com:BESEYE-CLOUD-SECURITY/openapi-starcharge-cloud.git
+git@github.com:BESEYE-CLOUD-SECURITY/SC_TW_CMS_WEB2.0.git
